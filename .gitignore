@@ -1,0 +1,5 @@
+venv
+.env
+Quadrant_DB_Key.txt
+test_qdrant.py
+available-journal-master_export_13-Nov-2025.csv
